@@ -4,3 +4,4 @@
 
 - initial release
 - gradio-based streaming interface for ai-powered code assistance
+<!-- fix note -->
