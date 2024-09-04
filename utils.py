@@ -187,3 +187,4 @@ def setup_index_and_chat_engine(docs, embed_model, llm, memory, custom_prompt, s
     )
     return chat_engine
 # chore: note
+
