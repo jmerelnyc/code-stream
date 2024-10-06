@@ -366,3 +366,4 @@ with gr.Blocks(title="Chat RAG", fill_width=True, css=css) as demo:
         removeRepo.click(modelUtils.reset_github_info, outputs=[repoOwnerUsername, repoName, repoBranch])
 
 demo.launch(inbrowser=True) # , share=True
+# fix tweak
